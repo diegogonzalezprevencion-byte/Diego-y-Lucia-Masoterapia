@@ -1,3 +1,0 @@
-import BookingForm from "./BookingForm";
-import {bookingServices} from "../lib/catalog";
-export default function RefreshAgenda({initialService}:{initialService?:string}){return <section className="u43-section" id="agenda"><div className="u43-wrap"><div className="u43-headrow"><div><span className="u43-eyebrow">Reserva en línea</span><h2>Agenda tu sesión</h2><p>Elige el lugar, el profesional y el horario que más te acomode.</p></div></div><BookingForm key={initialService||'default'} type="masoterapia" title="Reserva de Masoterapia" services={bookingServices} initialService={initialService}/></div></section>}
