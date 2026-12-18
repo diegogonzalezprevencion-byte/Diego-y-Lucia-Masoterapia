@@ -1,0 +1,14 @@
+UMBRAL CORPORAL — ACTUALIZACIÓN V45
+
+1. Descomprime este ZIP y sube sus archivos a la raíz del repositorio de GitHub habitual. Conserva app/, components/, lib/, public/ y package.json en la raíz del proyecto.
+2. Vercel desplegará la actualización al detectar el commit. No requiere nuevas variables de entorno ni cambios en Supabase para el flujo web.
+3. Verifica la sección Agenda:
+   - Mantiene mes en curso y mes siguiente; filtros por sucursal y masoterapeuta.
+   - Activa horarios de prueba desde el panel y comprueba que la agenda pública solo habilite los que tengan al menos 48 horas reales de anticipación.
+   - Los horarios bloqueados por el plazo no se pueden reservar mediante la API pública del sitio.
+   - Las consultas urgentes se derivan al WhatsApp corporativo.
+   - El administrador puede seguir gestionando la disponibilidad sin ese límite.
+4. Confirma que los testimonios aprobados aparezcan en el bloque ampliado y que las dos ofertas muestren colores distintos.
+5. No se cambiaron las fotografías de servicios, la configuración SMTP, el panel de gestión ni las tablas de la base de datos.
+
+Verificación local: 6 pruebas unitarias de cálculo del plazo y pruebas de las rutas públicas con cliente Supabase simulado y datos locales. No se pudo ejecutar la compilación completa de Next.js por falta de dependencias disponibles ni probar contra la base de producción. Las maquetas se implementaron con CSS adaptable; verifica la visualización tras desplegar.
